@@ -1,13 +1,13 @@
 
 # Tadiwos Getachew
 
-**PhD Biochemist | M.Sc. Organic Chemist | Computational Biology & Bioinformatics**
+**Structural & Molecular Biologist | Computational Biology & Bioinformatics**
 
 Bridging structural biochemistry and computational biology through experimental research, bioinformatics, omics analysis, machine learning, and deep learning.
 
 My research combines protein biochemistry, structural biology, and computational approaches to investigate complex biological systems.
 
-**Research Interests:** Structural Biochemistry · Protein Science · Bioinformatics · Metabolomics · Metagenomics · Machine Learning · Deep Learning
+**Research Interests:** Computational Biology · Bioinformatics · Structural Biology · Molecular Biology · Biophysics · Machine Learning · Deep Learning
 
 **Technical Skills:**
 - **Programming & Data Science:** Python, pandas, NumPy, Biopython
